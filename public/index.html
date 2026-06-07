@@ -6,7 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0070f3">
     <meta name="description" content="Fullstack Developer Portfolio - Portfolio de Mory">
-    <link rel="stylesheet" href="build/tailwind.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css" integrity="sha256-XoaMnoYC5TH6/+ihMEnospgm0J1PM/nioxbOUdnM8HY=" crossorigin="anonymous">
+    <link rel="stylesheet" href="path/to/fork-awesome/css/fork-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2/css/fork-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="/src/css/tailwind.css">
+    <link rel="stylesheet" href="/public/build/tailwind.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -290,12 +295,12 @@
         </div>
 
         <div class="bg-white dark:bg-dark-background p-8 rounded-lg shadow-lg">
-          <div class="w-16 h-16 bg-blue-400/10 rounded-full flex items-center justify-center mb-6">
+          <div class="w-16 h-16 bg-green-400/10 rounded-full flex items-center justify-center mb-6" style="background-color: rgba(74, 222, 128, 0.11);">
             <i class="fa-brands fa-vuejs text-3xl" style="color: #4ade80;"></i>
           </div>
           <h3 class="text-xl font-bold mb-4">VueJS</h3>
           <div class="w-full h-2 bg-gray-200 dark:bg-dark-background rounded-full overflow-hidden">
-            <div class="h-full bg-gradient-to-r from-primary to-secondary rounded-full" style="width: 70%;"></div>
+            <div class="h-full bg-gradient-to-r from-primary to-secondary rounded-full" style="width: 90%;"></div>
           </div>
         </div>
         
@@ -304,11 +309,11 @@
 
     <!-- Groupe 2 : Stack Backend (Prêt à accueillir vos technos) -->
     <div class="mb-12">
-      <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white border-b border-gray-200 dark:border-gray-700 pb-2">Développement Backend</h3>
+      <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white border-b border-gray-200 dark:border-gray-700 pb-2">Backend</h3>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         
        <div class="bg-white dark:bg-dark-background p-8 rounded-lg shadow-lg">
-          <div class="w-16 h-16 bg-blue-400/10 rounded-full flex items-center justify-center mb-6">
+          <div class="w-16 h-16 bg-red-400 rounded-full flex items-center justify-center mb-6" style="background-color:rgba(209, 45, 80, 0.11)">
             <i class="fa-nestjs text-3xl" style="color: #EA2853;"></i>
           </div>
           <h3 class="text-xl font-bold mb-4">NestJS</h3>
@@ -318,7 +323,7 @@
         </div> 
 
         <div class="bg-white dark:bg-dark-background p-8 rounded-lg shadow-lg">
-          <div class="w-16 h-16 bg-blue-400/10 rounded-full flex items-center justify-center mb-6">
+          <div class="w-16 h-16 bg-blue-400/10 rounded-full flex items-center justify-center mb-6" style="background-color: rgba(109, 107, 108, 0.11);">
             <i class="fa-brands fa-laravel text-3xl"></i>
           </div>
           <h3 class="text-xl font-bold mb-4">Laravel</h3>
@@ -328,14 +333,51 @@
         </div>
         
         <div class="bg-white dark:bg-dark-background p-8 rounded-lg shadow-lg">
-          <div class="w-16 h-16 bg-blue-400/10 rounded-full flex items-center justify-center mb-6">
-            <i class="fa-flask-custom text-3xl"></i>
+          <div class="w-16 h-16 bg-blue-400/10 rounded-full flex items-center justify-center mb-6" style="background: rgba(128, 128, 128, 0.103)">       
+            <i class="devicon-flask-original text-3xl"></i>
           </div>
           <h3 class="text-xl font-bold mb-4">Flask</h3>
           <div class="w-full h-2 bg-gray-200 dark:bg-dark-background rounded-full overflow-hidden">
             <div class="h-full bg-gradient-to-r from-primary to-secondary rounded-full" style="width: 80%;"></div>
           </div>
         </div> 
+
+      </div>
+    </div>
+    <!-- Base de données -->
+    <div class="mb-12">
+      <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white border-b border-gray-200 dark:border-gray-700 pb-2">Base de données</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+       <div class="bg-white dark:bg-dark-background p-8 rounded-lg shadow-lg">
+          <div class="w-16 h-16 rounded-full flex items-center justify-center mb-6" style="background-color: rgba(51, 103, 145, 0.103);">
+            <i class="devicon-mysql-original colored text-3xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-4">MySQL</h3>
+          <div class="w-full h-2 bg-gray-200 dark:bg-dark-background rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-primary to-secondary rounded-full" style="width: 85%;"></div>
+          </div>
+        </div> 
+
+        <div class="bg-white dark:bg-dark-background p-8 rounded-lg shadow-lg">
+          <div class="w-16 h-16 rounded-full flex items-center justify-center mb-6" style="background-color: rgba(122, 231, 167, 0.103);">
+            <i class="devicon-mongodb-plain colored text-3xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-4">MongoDB</h3>
+          <div class="w-full h-2 bg-gray-200 dark:bg-dark-background rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-primary to-secondary rounded-full" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-dark-background p-8 rounded-lg shadow-lg">
+          <div class="w-16 h-16 rounded-full flex items-center justify-center mb-6" style="background-color: rgba(51, 103, 145, 0.103);">
+            <i class="devicon-postgresql-plain colored text-3xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-4">PostgreSQL</h3>
+          <div class="w-full h-2 bg-gray-200 dark:bg-dark-background rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-primary to-secondary rounded-full" style="width: 75%;"></div>
+          </div>
+        </div>
 
       </div>
     </div>
@@ -538,7 +580,7 @@
                             </a>
                             <a href="#"
                                 class="w-10 h-10 bg-gray-100 dark:bg-dark-background-secondary rounded-full flex items-center justify-center text-gray-600 hover:text-primary dark:hover:text-primary dark:text-gray-400 transition-all duration-300">
-                                <i class="fa-brands fa-twitter"></i>
+                                <i class="fa-brands fa-x-twitter"></i>
                             </a>
                         </div>
                     </div>
@@ -619,7 +661,8 @@
                     </a>
                     <a href="#"
                         class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
-                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-x-twitter"></i>
+
                     </a>
                 </div>
             </div>
